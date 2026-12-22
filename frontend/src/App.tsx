@@ -1,13 +1,7 @@
-import { ECIES_CONFIG, PrivateKey, decrypt } from "eciesjs";
+import { decrypt, ECIES_CONFIG, PrivateKey } from "eciesjs";
 import * as utils from "eciesjs/utils";
 import { useMemo, useState } from "react";
-import {
-  Card,
-  CardContent,
-  CardFooter,
-  CardHeader,
-  CardTitle,
-} from "./components/ui/card";
+import { Card, CardContent, CardFooter, CardHeader, CardTitle } from "./components/ui/card";
 import { Input } from "./components/ui/input";
 
 const decoder = new TextDecoder();
@@ -61,7 +55,7 @@ function App() {
             />
           </div>
         </CardContent>
-        <CardFooter></CardFooter>
+        <CardFooter />
       </Card>
     </main>
   );
